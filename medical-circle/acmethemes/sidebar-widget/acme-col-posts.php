@@ -58,17 +58,17 @@ if ( ! class_exists( 'Medical_Circle_Posts_Col' ) ) {
 	        $background_options = esc_attr( $instance['background_options'] );
 	        ?>
             <p>
-                <label for="<?php echo $this->get_field_id( 'unique_id' ); ?>"><?php _e( 'Section ID', 'medical-circle' ); ?>:</label>
-                <input class="widefat" id="<?php echo $this->get_field_id( 'unique_id' ); ?>" name="<?php echo $this->get_field_name( 'unique_id' ); ?>" type="text" value="<?php echo $unique_id; ?>" />
+                <label for="<?php echo esc_attr( $this->get_field_id( 'unique_id' ) ); ?>"><?php _e( 'Section ID', 'medical-circle' ); ?>:</label>
+                <input class="widefat" id="<?php echo esc_attr( $this->get_field_id( 'unique_id' ) ); ?>" name="<?php echo esc_attr( $this->get_field_name( 'unique_id' ) ); ?>" type="text" value="<?php echo $unique_id; ?>" />
                 <br />
                 <small><?php _e('Enter a Unique Section ID. You can use this ID in Menu item for enabling One Page Menu.','medical-circle')?></small>
             </p>
             <p>
-                <label for="<?php echo $this->get_field_id( 'title' ); ?>"><?php _e( 'Title', 'medical-circle' ); ?>:</label>
-                <input class="widefat" id="<?php echo $this->get_field_id( 'title' ); ?>" name="<?php echo $this->get_field_name( 'title' ); ?>" type="text" value="<?php echo $title; ?>" />
+                <label for="<?php echo esc_attr( $this->get_field_id( 'title' ) ); ?>"><?php _e( 'Title', 'medical-circle' ); ?>:</label>
+                <input class="widefat" id="<?php echo esc_attr( $this->get_field_id( 'title' ) ); ?>" name="<?php echo esc_attr( $this->get_field_name( 'title' ) ); ?>" type="text" value="<?php echo $title; ?>" />
             </p>
             <p>
-                <label for="<?php echo $this->get_field_id('medical_circle_cat_id'); ?>"><?php _e('Select Category', 'medical-circle'); ?></label>
+                <label for="<?php echo esc_attr( $this->get_field_id( 'medical_circle_cat_id' ) ); ?>"><?php _e('Select Category', 'medical-circle'); ?></label>
                 <?php
                 $medical_circle_dropown_cat = array(
                     'show_option_none'   => __('From Recent Posts','medical-circle'),
@@ -89,12 +89,12 @@ if ( ! class_exists( 'Medical_Circle_Posts_Col' ) ) {
                 ?>
             </p>
             <p>
-                <label for="<?php echo $this->get_field_id( 'post_number' ); ?>"><?php _e( 'Post Number', 'medical-circle' ); ?>:</label>
-                <input class="widefat" id="<?php echo $this->get_field_id( 'post_number' ); ?>" name="<?php echo $this->get_field_name( 'post_number' ); ?>" type="number" value="<?php echo $post_number; ?>" />
+                <label for="<?php echo esc_attr( $this->get_field_id( 'post_number' ) ); ?>"><?php _e( 'Post Number', 'medical-circle' ); ?>:</label>
+                <input class="widefat" id="<?php echo esc_attr( $this->get_field_id( 'post_number' ) ); ?>" name="<?php echo esc_attr( $this->get_field_name( 'post_number' ) ); ?>" type="number" value="<?php echo $post_number; ?>" />
             </p>
             <p>
-                <label for="<?php echo $this->get_field_id( 'column_number' ); ?>"><?php _e( 'Column Number', 'medical-circle' ); ?>:</label>
-                <select class="widefat" id="<?php echo $this->get_field_id( 'column_number' ); ?>" name="<?php echo $this->get_field_name( 'column_number' ); ?>" >
+                <label for="<?php echo esc_attr( $this->get_field_id( 'column_number' ) ); ?>"><?php _e( 'Column Number', 'medical-circle' ); ?>:</label>
+                <select class="widefat" id="<?php echo esc_attr( $this->get_field_id( 'column_number' ) ); ?>" name="<?php echo esc_attr( $this->get_field_name( 'column_number' ) ); ?>" >
                     <?php
                     $medical_circle_posts_col_column_numbers = medical_circle_column_number();
                     foreach ( $medical_circle_posts_col_column_numbers as $key => $value ){
@@ -106,20 +106,20 @@ if ( ! class_exists( 'Medical_Circle_Posts_Col' ) ) {
                 </select>
             </p>
             <p>
-                <label for="<?php echo $this->get_field_id( 'read_more_text' ); ?>"><?php _e( 'Read More Text', 'medical-circle' ); ?>:</label>
-                <input class="widefat" id="<?php echo $this->get_field_id( 'read_more_text' ); ?>" name="<?php echo $this->get_field_name( 'read_more_text' ); ?>" type="text" value="<?php echo $read_more_text; ?>" />
+                <label for="<?php echo esc_attr( $this->get_field_id( 'read_more_text' ) ); ?>"><?php _e( 'Read More Text', 'medical-circle' ); ?>:</label>
+                <input class="widefat" id="<?php echo esc_attr( $this->get_field_id( 'read_more_text' ) ); ?>" name="<?php echo esc_attr( $this->get_field_name( 'read_more_text' ) ); ?>" type="text" value="<?php echo esc_attr( $read_more_text ); ?>" />
             </p>
             <p>
-                <label for="<?php echo $this->get_field_id( 'button_text' ); ?>"><?php _e( 'Extra Button Text', 'medical-circle' ); ?>:</label>
-                <input class="widefat" id="<?php echo $this->get_field_id( 'button_text' ); ?>" name="<?php echo $this->get_field_name( 'button_text' ); ?>" type="text" value="<?php echo $button_text; ?>" />
+                <label for="<?php echo esc_attr( $this->get_field_id( 'button_text' ) ); ?>"><?php _e( 'Extra Button Text', 'medical-circle' ); ?>:</label>
+                <input class="widefat" id="<?php echo esc_attr( $this->get_field_id( 'button_text' ) ); ?>" name="<?php echo esc_attr( $this->get_field_name( 'button_text' ) ); ?>" type="text" value="<?php echo esc_html( $button_text ); ?>" />
             </p>
             <p>
-                <label for="<?php echo $this->get_field_id( 'button_url' ); ?>"><?php _e( 'Button Link Url', 'medical-circle' ); ?>:</label>
-                <input class="widefat" id="<?php echo $this->get_field_id( 'button_url' ); ?>" name="<?php echo $this->get_field_name( 'button_url' ); ?>" type="text" value="<?php echo $button_url; ?>" />
+                <label for="<?php echo esc_attr( $this->get_field_id( 'button_url' ) ); ?>"><?php _e( 'Button Link Url', 'medical-circle' ); ?>:</label>
+                <input class="widefat" id="<?php echo esc_attr( $this->get_field_id( 'button_url' ) ); ?>" name="<?php echo esc_attr( $this->get_field_name( 'button_url' ) ); ?>" type="text" value="<?php echo $button_url; ?>" />
             </p>
             <p>
-                <label for="<?php echo $this->get_field_id( 'background_options' ); ?>"><?php _e( 'Background Options', 'medical-circle' ); ?>:</label>
-                <select class="widefat" id="<?php echo $this->get_field_id( 'background_options' ); ?>" name="<?php echo $this->get_field_name( 'background_options' ); ?>">
+                <label for="<?php echo esc_attr( $this->get_field_id( 'background_options' ) ); ?>"><?php _e( 'Background Options', 'medical-circle' ); ?>:</label>
+                <select class="widefat" id="<?php echo esc_attr( $this->get_field_id( 'background_options' ) ); ?>" name="<?php echo esc_attr( $this->get_field_name( 'background_options' ) ); ?>">
 			        <?php
 			        $medical_circle_background_options = medical_circle_background_options();
 			        foreach ( $medical_circle_background_options as $key => $value ) {
@@ -236,7 +236,7 @@ if ( ! class_exists( 'Medical_Circle_Posts_Col' ) ) {
                                     $init_animate_content .= " col-sm-12 col-md-3";
                                 }
                                 ?>
-                                <div class="blog-item-wrapper <?php echo $init_animate_content; ?>">
+                                <div class="blog-item-wrapper <?php echo esc_attr( $init_animate_content ); ?>">
                                     <?php get_template_part( 'template-parts/content', 'recent' );?>
                                 </div>
                                 <?php
@@ -250,8 +250,8 @@ if ( ! class_exists( 'Medical_Circle_Posts_Col' ) ) {
                             ?>
                             <div class="clearfix"></div>
                             <div class="at-btn-wrap">
-                                <a class="btn btn-primary" href="<?php echo $button_url;?>">
-                                    <?php echo $button_text; ?>
+                                <a class="btn btn-primary" href="<?php echo esc_url( $button_url ); ?>">
+                                    <?php echo esc_html( $button_text ); ?>
                                 </a>
                             </div>
                             <?php

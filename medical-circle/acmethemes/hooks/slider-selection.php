@@ -23,13 +23,13 @@ if ( ! function_exists( 'medical_circle_default_slider' ) ) :
 		?>
 		<div class="image-slider-wrapper home-fullscreen ">
 			<div class="acme-slick-carausel">
-				<div class="item" style="<?php echo $bg_image_style; ?>">
-					<div class="slider-content <?php echo $text_align; ?>">
+				<div class="item" style="<?php echo esc_attr( $bg_image_style ); ?>">
+					<div class="slider-content <?php echo esc_attr( $text_align ); ?>">
 						<div class="container">
-							<div class="banner-title <?php echo $animation1; ?>">
+							<div class="banner-title <?php echo esc_attr( $animation1 ); ?>">
 								<?php _e( 'Medical Circle', 'medical-circle' ); ?>
 							</div>
-							<div class="image-slider-caption <?php echo $animation2; ?>">
+							<div class="image-slider-caption <?php echo esc_attr( $animation2 ); ?>">
 								<?php _e( 'The modern Medical WordPress Theme', 'medical-circle' ); ?>
 							</div>
 						</div>
@@ -96,7 +96,7 @@ if ( ! function_exists( 'medical_circle_feature_slider' ) ) :
 			/*The Loop*/
 			if ( $slider_query->have_posts() ) :
 				?>
-				<div class="image-slider-wrapper home-fullscreen <?php echo $medical_circle_fs_image_display_options; ?>">
+				<div class="image-slider-wrapper home-fullscreen <?php echo esc_attr( $medical_circle_fs_image_display_options ); ?>">
 					<div class="acme-slick-carausel">
 						<?php
 						$slider_index = 1;
@@ -138,23 +138,23 @@ if ( ! function_exists( 'medical_circle_feature_slider' ) ) :
 							}
 							$slides_single_data = $slides_other_data[ get_the_ID() ];
 							?>
-							<div class="item" style="<?php echo $bg_image_style; ?>">
+							<div class="item" style="<?php echo esc_attr( $bg_image_style ); ?>">
 								<?php
 								if ( 'responsive-img' == $medical_circle_fs_image_display_options ) {
 									echo '<img src="' . esc_url( $image_url[0] ) . '"/>';
 								}
 								?>
-								<div class="slider-content <?php echo $text_align; ?>">
+								<div class="slider-content <?php echo esc_attr( $text_align ); ?>">
 									<div class="container">
 										<?php
 										if ( 1 == $medical_circle_feature_slider_image_only ) {
 											?>
-											<div class="banner-title <?php echo $animation1; ?>"><?php the_title(); ?></div>
+											<div class="banner-title <?php echo esc_attr( $animation1 ); ?>"><?php the_title(); ?></div>
 											<?php
 										}
 										if ( 1 == $medical_circle_feature_slider_image_excerpt ) {
 											?>
-											<div class="image-slider-caption <?php echo $animation2; ?>">
+											<div class="image-slider-caption <?php echo esc_attr( $animation2 ); ?>">
 												<?php the_excerpt(); ?>
 											</div>
 											<?php

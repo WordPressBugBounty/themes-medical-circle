@@ -20,7 +20,7 @@ if ( !function_exists('medical_circle_alter_comment_form') ) :
         $form['comment_field'] = '<p class="comment-form-comment"><label for="comment"></label> <textarea id="comment" name="comment" placeholder="'.esc_attr__( 'Comment', 'medical-circle' ).'" cols="45" rows="8" aria-required="true"></textarea></p>';
         $form['comment_notes_before'] = '';
         $form['label_submit'] = __( 'Add Comment', 'medical-circle' );
-        $form['title_reply'] = sprintf( __( '%s Leave a Comment', 'medical-circle' ), '<span></span>' );
+        $form['title_reply'] = '<span></span> ' . esc_html__( 'Leave a Comment', 'medical-circle' );
 
         return $form;
     }

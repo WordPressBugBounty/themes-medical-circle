@@ -65,7 +65,7 @@ if ( ! function_exists( 'medical_circle_basic_info' ) ) :
 				break;
 			}
 			?>
-			<div class="info-icon-box <?php echo $col; ?>">
+			<div class="info-icon-box <?php echo esc_attr( $col ); ?>">
 				<?php
 				if ( ! empty( $base_basic_info_data['icon'] ) ) {
 					?>

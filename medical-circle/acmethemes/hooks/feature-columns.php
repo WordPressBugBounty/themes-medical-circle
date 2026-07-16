@@ -91,7 +91,7 @@ if ( ! function_exists( 'medical_circle_feature_column' ) ) :
 								</div>
 							</div>
 								<?php
-								echo $clearfix;
+								echo esc_attr( $clearfix );
 								++$i;
 						endwhile;
 							?>

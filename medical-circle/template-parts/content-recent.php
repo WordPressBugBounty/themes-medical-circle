@@ -26,7 +26,7 @@ global  $medical_circle_read_more_text;
 		        $no_blog_image = 'no-image';
 	        }
 	        ?>
-            <header class="entry-header <?php echo $no_blog_image; ?>">
+            <header class="entry-header <?php echo esc_attr( $no_blog_image ); ?>">
                 <div class="entry-meta">
                     <a href="<?php the_permalink(); ?>">
                     <span class="day-month">
@@ -41,7 +41,7 @@ global  $medical_circle_read_more_text;
                 </div><!-- .entry-meta -->
             </header><!-- .entry-header -->
         </div>
-        <div class="entry-content <?php echo $no_blog_image?>">
+        <div class="entry-content <?php echo esc_attr( $no_blog_image ); ?>">
             <div class="entry-header-title">
                 <?php the_title( sprintf( '<h2 class="entry-title"><a href="%s" rel="bookmark">', esc_url( get_permalink() ) ), '</a></h2>' ); ?>
             </div>

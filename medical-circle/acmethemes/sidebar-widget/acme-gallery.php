@@ -65,14 +65,14 @@ if ( ! class_exists( 'Medical_Circle_Gallery' ) ) {
             $image_popup_type = esc_attr( $instance[ 'image_popup_type' ] );
             ?>
             <p>
-                <label for="<?php echo $this->get_field_id( 'unique_id' ); ?>"><?php _e( 'Section ID', 'medical-circle' ); ?>:</label>
-                <input class="widefat" id="<?php echo $this->get_field_id( 'unique_id' ); ?>" name="<?php echo $this->get_field_name( 'unique_id' ); ?>" type="text" value="<?php echo $unique_id; ?>" />
+                <label for="<?php echo esc_attr( $this->get_field_id( 'unique_id' ) ); ?>"><?php _e( 'Section ID', 'medical-circle' ); ?>:</label>
+                <input class="widefat" id="<?php echo esc_attr( $this->get_field_id( 'unique_id' ) ); ?>" name="<?php echo esc_attr( $this->get_field_name( 'unique_id' ) ); ?>" type="text" value="<?php echo $unique_id; ?>" />
                 <br />
                 <small><?php _e('Enter a Unique Section ID. You can use this ID in Menu item for enabling One Page Menu.','medical-circle')?></small>
             </p>
             <p>
-                <label for="<?php echo $this->get_field_id( 'title' ); ?>"><?php _e( 'Title', 'medical-circle' ); ?>:</label>
-                <input class="widefat" id="<?php echo $this->get_field_id( 'title' ); ?>" name="<?php echo $this->get_field_name( 'title' ); ?>" type="text" value="<?php echo $title; ?>" />
+                <label for="<?php echo esc_attr( $this->get_field_id( 'title' ) ); ?>"><?php _e( 'Title', 'medical-circle' ); ?>:</label>
+                <input class="widefat" id="<?php echo esc_attr( $this->get_field_id( 'title' ) ); ?>" name="<?php echo esc_attr( $this->get_field_name( 'title' ) ); ?>" type="text" value="<?php echo $title; ?>" />
             </p>
 
             <!--updated code-->
@@ -176,8 +176,8 @@ if ( ! class_exists( 'Medical_Circle_Gallery' ) ) {
             <!--updated code-->
 
             <p>
-                <label for="<?php echo $this->get_field_id( 'column_number' ); ?>"><?php _e( 'Column Number', 'medical-circle' ); ?>:</label>
-                <select class="widefat" id="<?php echo $this->get_field_id( 'column_number' ); ?>" name="<?php echo $this->get_field_name( 'column_number' ); ?>" >
+                <label for="<?php echo esc_attr( $this->get_field_id( 'column_number' ) ); ?>"><?php _e( 'Column Number', 'medical-circle' ); ?>:</label>
+                <select class="widefat" id="<?php echo esc_attr( $this->get_field_id( 'column_number' ) ); ?>" name="<?php echo esc_attr( $this->get_field_name( 'column_number' ) ); ?>" >
                     <?php
                     $medical_circle_column_numbers = medical_circle_column_number();
                     foreach ( $medical_circle_column_numbers as $key => $value ){
@@ -189,8 +189,8 @@ if ( ! class_exists( 'Medical_Circle_Gallery' ) ) {
                 </select>
             </p>
             <p>
-                <label for="<?php echo $this->get_field_id( 'image_popup_type' ); ?>"><?php _e( 'Image Popup Type', 'medical-circle' ); ?>:</label>
-                <select class="widefat" id="<?php echo $this->get_field_id( 'image_popup_type' ); ?>" name="<?php echo $this->get_field_name( 'image_popup_type' ); ?>" >
+                <label for="<?php echo esc_attr( $this->get_field_id( 'image_popup_type' ) ); ?>"><?php _e( 'Image Popup Type', 'medical-circle' ); ?>:</label>
+                <select class="widefat" id="<?php echo esc_attr( $this->get_field_id( 'image_popup_type' ) ); ?>" name="<?php echo esc_attr( $this->get_field_name( 'image_popup_type' ) ); ?>" >
                     <?php
                     $medical_circle_gallery_image_popup = medical_circle_gallery_image_popup();
                     foreach ( $medical_circle_gallery_image_popup as $key => $value ){
@@ -258,7 +258,7 @@ if ( ! class_exists( 'Medical_Circle_Gallery' ) ) {
 
             echo $args['before_widget'];
             ?>
-            <section id="<?php echo $unique_id;?>" class="at-widgets acme-gallery">
+            <section id="<?php echo esc_attr( $unique_id ); ?>" class="at-widgets acme-gallery">
                 <div class="fullwidth-container">
                     <?php
                     if( !empty( $title) ){

@@ -2,10 +2,10 @@
 
 Contributors: acmethemes
 Tags: blog, entertainment, education, one-column, two-columns, three-columns, four-columns, left-sidebar, right-sidebar, custom-background, custom-colors, custom-header, custom-menu, custom-logo, featured-images, footer-widgets, full-width-template, rtl-language-support, sticky-post, theme-options, threaded-comments, translation-ready, wide-blocks
-Requires at least: 4.8
-Requires PHP: 5.6.25
-Tested up to: 6.8
-Stable tag: 3.0.7
+Requires at least: 6.6
+Requires PHP: 7.4
+Tested up to: 7.0
+Stable tag: 4.0.0
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -52,14 +52,15 @@ Medical Circle bundles the following third-party resources:
 
 == Screenshots ==
 
-- https://pixabay.com/en/eye-surgery-female-medical-young-766166/ - License CC0 Public Domain, Uploaded May 14, 2015
 - https://www.pexels.com/photo/clinic-doctor-health-hospital-4154/ - License CC0 Public Domain, Uploaded: Dec. 11, 2014
 - https://www.pexels.com/photo/view-of-clinic-305568/ License CC0 Public Domain
-- https://pixabay.com/en/doctor-medical-medicine-health-563429/ - License CC0 Public Domain, Uploaded: Dec. 11, 2014
-- Other Images: medical.jpg https://pixabay.com/en/medic-hospital-laboratory-medical-563425/ - License CC0 Public Domain, Uploaded: Dec. 11, 2014
 - default-image.jpg: Self Created - License CC0 Public Domain
 
 == Change log ==
+
+= 4.0.0 - Jul 14 2026 =
+* Updated: WordPress 7.0 compatibility
+* Updated: Requires PHP 7.4
 
 = 3.0.6 - Jan 21 2025 =
 * Added: Enhanced support for the latest WordPress version.
@@ -158,3 +159,13 @@ Medical Circle bundles the following third-party resources:
 1. In the admin area, go to Appearance > Customize
 2. You will find different options in customizer
 3. Add/Edit Widgets, Page and Post
+
+== Installation ==
+
+1. Download the theme zip file.
+2. In your Admin Dashboard go to Appearance > Themes.
+3. Click on the Add New button.
+4. Click Upload Plugin and then click Choose File.
+5. Select the downloaded zip file and click Install Now.
+6. After installation, click Activate.
+

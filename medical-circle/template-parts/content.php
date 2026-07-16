@@ -33,7 +33,7 @@ $no_blog_image                        = '';
 			<?php
 			if ( 'post' === get_post_type() ) :
 				?>
-				<header class="entry-header <?php echo $no_blog_image; ?>">
+				<header class="entry-header <?php echo esc_attr( $no_blog_image ); ?>">
 					<div class="entry-meta">
 						<a href="<?php the_permalink(); ?>">
 							<span class="day-month">
@@ -53,7 +53,7 @@ $no_blog_image                        = '';
 			endif;
 			?>
 		</div>
-		<div class="entry-content <?php echo $no_blog_image; ?>">
+		<div class="entry-content <?php echo esc_attr( $no_blog_image ); ?>">
 			<div class="entry-header-title">
 				<?php the_title( sprintf( '<h2 class="entry-title"><a href="%s" rel="bookmark">', esc_url( get_permalink() ) ), '</a></h2>' ); ?>
 			</div>
@@ -66,7 +66,7 @@ $no_blog_image                        = '';
 			if ( ! empty( $medical_circle_blog_archive_read_more ) ) {
 				?>
 				<a class="btn btn-primary" href="<?php the_permalink(); ?> ">
-					<?php echo $medical_circle_blog_archive_read_more; ?>
+					<?php echo esc_html( $medical_circle_blog_archive_read_more ); ?>
 				</a>
 				<?php
 			}

@@ -39,17 +39,17 @@ if ( ! class_exists( 'Medical_Circle_Accordion' ) ) {
 	        $background_options = esc_attr( $instance['background_options'] );
 	        ?>
             <p>
-                <label for="<?php echo $this->get_field_id( 'unique_id' ); ?>"><?php _e( 'Section ID', 'medical-circle' ); ?>:</label>
-                <input class="widefat" id="<?php echo $this->get_field_id( 'unique_id' ); ?>" name="<?php echo $this->get_field_name( 'unique_id' ); ?>" type="text" value="<?php echo $unique_id; ?>" />
+                <label for="<?php echo esc_attr( $this->get_field_id( 'unique_id' ) ); ?>"><?php _e( 'Section ID', 'medical-circle' ); ?>:</label>
+                <input class="widefat" id="<?php echo esc_attr( $this->get_field_id( 'unique_id' ) ); ?>" name="<?php echo esc_attr( $this->get_field_name( 'unique_id' ) ); ?>" type="text" value="<?php echo $unique_id; ?>" />
                 <br />
                 <small><?php _e('Enter a Unique Section ID. You can use this ID in Menu item for enabling One Page Menu.','medical-circle')?></small>
             </p>
             <p>
-                <label for="<?php echo $this->get_field_id( 'title' ); ?>"><?php _e( 'Title', 'medical-circle' ); ?>:</label>
-                <input class="widefat" id="<?php echo $this->get_field_id( 'title' ); ?>" name="<?php echo $this->get_field_name( 'title' ); ?>" type="text" value="<?php echo $title; ?>" />
+                <label for="<?php echo esc_attr( $this->get_field_id( 'title' ) ); ?>"><?php _e( 'Title', 'medical-circle' ); ?>:</label>
+                <input class="widefat" id="<?php echo esc_attr( $this->get_field_id( 'title' ) ); ?>" name="<?php echo esc_attr( $this->get_field_name( 'title' ) ); ?>" type="text" value="<?php echo $title; ?>" />
             </p>
             <p>
-                <label for="<?php echo $this->get_field_id('fs_image'); ?>">
+                <label for="<?php echo esc_attr( $this->get_field_id( 'fs_image' ) ); ?>">
                     <?php _e( 'Select Image', 'medical-circle' ); ?>:
                 </label>
                 <?php
@@ -61,7 +61,7 @@ if ( ! class_exists( 'Medical_Circle_Accordion' ) ) {
                 <span class="img-preview-wrap" <?php echo  $medical_circle_display_none ; ?>>
                     <img class="widefat" src="<?php echo esc_url( $fs_image ); ?>" alt="<?php esc_attr_e( 'Image preview', 'medical-circle' ); ?>"  />
                 </span><!-- .img-preview-wrap -->
-                <input type="text" class="widefat" name="<?php echo $this->get_field_name('fs_image'); ?>" id="<?php echo $this->get_field_id('fs_image'); ?>" value="<?php echo esc_url( $fs_image ); ?>" />
+                <input type="text" class="widefat" name="<?php echo esc_attr( $this->get_field_name( 'fs_image' ) ); ?>" id="<?php echo esc_attr( $this->get_field_id( 'fs_image' ) ); ?>" value="<?php echo esc_url( $fs_image ); ?>" />
                 <input type="button" value="<?php esc_attr_e( 'Upload Image', 'medical-circle' ); ?>" class="button media-image-upload" data-title="<?php esc_attr_e( 'Select Image','medical-circle'); ?>" data-button="<?php esc_attr_e( 'Select Image','medical-circle'); ?>"/>
                 <input type="button" value="<?php esc_attr_e( 'Remove Image', 'medical-circle' ); ?>" class="button media-image-remove" />
             </p>
@@ -166,8 +166,8 @@ if ( ! class_exists( 'Medical_Circle_Accordion' ) ) {
 		        ?>
             </div>
             <p>
-                <label for="<?php echo $this->get_field_id( 'background_options' ); ?>"><?php _e( 'Background Options', 'medical-circle' ); ?>:</label>
-                <select class="widefat" id="<?php echo $this->get_field_id( 'background_options' ); ?>" name="<?php echo $this->get_field_name( 'background_options' ); ?>">
+                <label for="<?php echo esc_attr( $this->get_field_id( 'background_options' ) ); ?>"><?php _e( 'Background Options', 'medical-circle' ); ?>:</label>
+                <select class="widefat" id="<?php echo esc_attr( $this->get_field_id( 'background_options' ) ); ?>" name="<?php echo esc_attr( $this->get_field_name( 'background_options' ) ); ?>">
 			        <?php
 			        $medical_circle_background_options = medical_circle_background_options();
 			        foreach ( $medical_circle_background_options as $key => $value ) {
@@ -254,15 +254,15 @@ if ( ! class_exists( 'Medical_Circle_Accordion' ) ) {
 
                         if( !empty( $fs_image )){
                             ?>
-                            <div class="col-md-6 <?php echo $animation1;?>">
-                                <img src="<?php echo $fs_image?>" />
+                            <div class="col-md-6 <?php echo esc_attr( $animation1 ); ?>">
+                                <img src="<?php echo esc_url( $fs_image ); ?>" />
                             </div>
                             <?php
                             $col= 'col-md-6';
                         }
                         ?>
 
-                        <div class="<?php echo $col;?>">
+                        <div class="<?php echo esc_attr( $col ); ?>">
                             <div class="accordion-content">
 	                            <?php
 	                            $post_in = array();

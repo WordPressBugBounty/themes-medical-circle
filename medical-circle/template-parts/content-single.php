@@ -23,7 +23,7 @@ $no_blog_image = '';
 		        $no_blog_image = 'no-image';
 	        endif;
 	        ?>
-            <header class="entry-header <?php echo $no_blog_image; ?>">
+            <header class="entry-header <?php echo esc_attr( $no_blog_image ); ?>">
                 <div class="entry-meta">
 				<span class="day-month">
 					<span class="day">
@@ -40,7 +40,7 @@ $no_blog_image = '';
                 </div><!-- .entry-meta -->
             </header><!-- .entry-header -->
         </div>
-		<div class="entry-content <?php echo $no_blog_image?>">
+		<div class="entry-content <?php echo esc_attr( $no_blog_image ); ?>">
 			<footer class="entry-footer">
 				<?php medical_circle_entry_footer(); ?>
 			</footer><!-- .entry-footer -->

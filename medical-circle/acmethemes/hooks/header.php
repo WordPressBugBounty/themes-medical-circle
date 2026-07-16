@@ -181,7 +181,7 @@ if ( ! function_exists( 'medical_circle_header' ) ) :
 			echo '</div></div>';
 		}
 		?>
-		<div class="navbar at-navbar <?php echo $medical_circle_nav_class; ?>" id="navbar" role="navigation">
+		<div class="navbar at-navbar <?php echo esc_attr( $medical_circle_nav_class ); ?>" id="navbar" role="navigation">
 			<div class="container">
 				<div class="navbar-header">
 					<button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse"><i class="fa fa-bars"></i></button>

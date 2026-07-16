@@ -49,14 +49,14 @@ if ( ! class_exists( 'Medical_Circle_Department' ) ) {
 	        $background_options = esc_attr( $instance['background_options'] );
 	        ?>
             <p>
-                <label for="<?php echo $this->get_field_id( 'unique_id' ); ?>"><?php _e( 'Section ID', 'medical-circle' ); ?>:</label>
-                <input class="widefat" id="<?php echo $this->get_field_id( 'unique_id' ); ?>" name="<?php echo $this->get_field_name( 'unique_id' ); ?>" type="text" value="<?php echo $unique_id; ?>" />
+                <label for="<?php echo esc_attr( $this->get_field_id( 'unique_id' ) ); ?>"><?php _e( 'Section ID', 'medical-circle' ); ?>:</label>
+                <input class="widefat" id="<?php echo esc_attr( $this->get_field_id( 'unique_id' ) ); ?>" name="<?php echo esc_attr( $this->get_field_name( 'unique_id' ) ); ?>" type="text" value="<?php echo $unique_id; ?>" />
                 <br />
                 <small><?php _e('Enter a Unique Section ID. You can use this ID in Menu item for enabling One Page Menu.','medical-circle')?></small>
             </p>
             <p>
-                <label for="<?php echo $this->get_field_id( 'title' ); ?>"><?php _e( 'Title', 'medical-circle' ); ?>:</label>
-                <input class="widefat" id="<?php echo $this->get_field_id( 'title' ); ?>" name="<?php echo $this->get_field_name( 'title' ); ?>" type="text" value="<?php echo $title; ?>" />
+                <label for="<?php echo esc_attr( $this->get_field_id( 'title' ) ); ?>"><?php _e( 'Title', 'medical-circle' ); ?>:</label>
+                <input class="widefat" id="<?php echo esc_attr( $this->get_field_id( 'title' ) ); ?>" name="<?php echo esc_attr( $this->get_field_name( 'title' ) ); ?>" type="text" value="<?php echo $title; ?>" />
             </p>
 
             <!--updated code-->
@@ -160,21 +160,21 @@ if ( ! class_exists( 'Medical_Circle_Department' ) ) {
             </div>
             <!--updated code-->
             <p>
-                <label for="<?php echo $this->get_field_id( 'read_more_text' ); ?>"><?php _e( 'Read More Text', 'medical-circle' ); ?>:</label>
-                <input class="widefat" id="<?php echo $this->get_field_id( 'read_more_text' ); ?>" name="<?php echo $this->get_field_name( 'read_more_text' ); ?>" type="text" value="<?php echo $read_more_text; ?>" />
+                <label for="<?php echo esc_attr( $this->get_field_id( 'read_more_text' ) ); ?>"><?php _e( 'Read More Text', 'medical-circle' ); ?>:</label>
+                <input class="widefat" id="<?php echo esc_attr( $this->get_field_id( 'read_more_text' ) ); ?>" name="<?php echo esc_attr( $this->get_field_name( 'read_more_text' ) ); ?>" type="text" value="<?php echo esc_attr( $read_more_text ); ?>" />
             </p>
             <p>
-                <input class="widefat" id="<?php echo $this->get_field_id( 'enable_appointment' ); ?>" name="<?php echo $this->get_field_name( 'enable_appointment' ); ?>" value="1" type="checkbox" <?php checked(true, $enable_appointment, true)?> />
-                <label for="<?php echo $this->get_field_id( 'enable_appointment' ); ?>"><?php _e( 'Enable Appointment Button', 'medical-circle' ); ?>:</label>
+                <input class="widefat" id="<?php echo esc_attr( $this->get_field_id( 'enable_appointment' ) ); ?>" name="<?php echo esc_attr( $this->get_field_name( 'enable_appointment' ) ); ?>" value="1" type="checkbox" <?php checked(true, $enable_appointment, true)?> />
+                <label for="<?php echo esc_attr( $this->get_field_id( 'enable_appointment' ) ); ?>"><?php _e( 'Enable Appointment Button', 'medical-circle' ); ?>:</label>
 
             </p>
             <p>
-                <label for="<?php echo $this->get_field_id( 'appointment_text' ); ?>"><?php _e( 'Appointment Text', 'medical-circle' ); ?>:</label>
-                <input class="widefat" id="<?php echo $this->get_field_id( 'appointment_text' ); ?>" name="<?php echo $this->get_field_name( 'appointment_text' ); ?>" type="text" value="<?php echo $appointment_text; ?>" />
+                <label for="<?php echo esc_attr( $this->get_field_id( 'appointment_text' ) ); ?>"><?php _e( 'Appointment Text', 'medical-circle' ); ?>:</label>
+                <input class="widefat" id="<?php echo esc_attr( $this->get_field_id( 'appointment_text' ) ); ?>" name="<?php echo esc_attr( $this->get_field_name( 'appointment_text' ) ); ?>" type="text" value="<?php echo $appointment_text; ?>" />
             </p>
             <p>
-                <label for="<?php echo $this->get_field_id( 'background_options' ); ?>"><?php _e( 'Background Options', 'medical-circle' ); ?>:</label>
-                <select class="widefat" id="<?php echo $this->get_field_id( 'background_options' ); ?>" name="<?php echo $this->get_field_name( 'background_options' ); ?>">
+                <label for="<?php echo esc_attr( $this->get_field_id( 'background_options' ) ); ?>"><?php _e( 'Background Options', 'medical-circle' ); ?>:</label>
+                <select class="widefat" id="<?php echo esc_attr( $this->get_field_id( 'background_options' ) ); ?>" name="<?php echo esc_attr( $this->get_field_name( 'background_options' ) ); ?>">
 			        <?php
 			        $medical_circle_background_options = medical_circle_background_options();
 			        foreach ( $medical_circle_background_options as $key => $value ) {
@@ -249,7 +249,7 @@ if ( ! class_exists( 'Medical_Circle_Department' ) ) {
 
             echo $args['before_widget'];
             ?>
-            <section id="<?php echo $unique_id;?>" class="at-widgets at-department <?php echo $bg_gray_class;?>">
+            <section id="<?php echo esc_attr( $unique_id ); ?>" class="at-widgets at-department <?php echo esc_attr( $bg_gray_class ); ?>">
                 <div class="container">
                     <div class="main-title init-animate fadeIn">
                         <?php
@@ -286,7 +286,7 @@ if ( ! class_exists( 'Medical_Circle_Department' ) ) {
 	                            while( $department_query->have_posts() ):$department_query->the_post();
 	                                $active = ( $i == 0?'active':'');
                                     ?>
-                                    <div class="department-title <?php echo $active;?>">
+                                    <div class="department-title <?php echo esc_attr( $active ); ?>">
                                         <a href="#" data-id="atdp-<?php echo esc_attr( get_the_ID() );?>">
 	                                        <?php the_title(); ?>
                                             <i class="fa fa-angle-right"></i>
@@ -319,7 +319,7 @@ if ( ! class_exists( 'Medical_Circle_Department' ) ) {
 			                                    $no_blog_image = 'col-md-12';
 		                                    }
 		                                    ?>
-                                            <div class="<?php echo $no_blog_image;?>">
+                                            <div class="<?php echo esc_attr( $no_blog_image ); ?>">
                                                 <div class="entry-header-title">
 				                                    <?php the_title( sprintf( '<h2 class="entry-title"><a href="%s" rel="bookmark">', esc_url( get_permalink() ) ), '</a></h2>' ); ?>
                                                 </div>
