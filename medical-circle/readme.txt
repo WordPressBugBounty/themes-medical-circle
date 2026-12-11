@@ -4,8 +4,8 @@ Contributors: acmethemes
 Tags: blog, entertainment, education, one-column, two-columns, three-columns, four-columns, left-sidebar, right-sidebar, custom-background, custom-colors, custom-header, custom-menu, custom-logo, featured-images, footer-widgets, full-width-template, rtl-language-support, sticky-post, theme-options, threaded-comments, translation-ready, wide-blocks
 Requires at least: 6.6
 Requires PHP: 7.4
-Tested up to: 7.0
-Stable tag: 4.0.0
+Tested up to: 7.2
+Stable tag: 4.0.1
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -56,7 +56,10 @@ Medical Circle bundles the following third-party resources:
 - https://www.pexels.com/photo/view-of-clinic-305568/ License CC0 Public Domain
 - default-image.jpg: Self Created - License CC0 Public Domain
 
-== Change log ==
+== Changelog ==
+
+= 4.0.1 - Dec 09 2026 =
+* Updated: WordPress 7.2 compatibility
 
 = 4.0.0 - Jul 14 2026 =
 * Updated: WordPress 7.0 compatibility

@@ -2,20 +2,20 @@
 # This file is distributed under the GNU General Public License v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Medical Circle 4.0.0\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/medical-circle\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-07-16T12:57:56+00:00\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.12.0\n"
+"POT-Creation-Date: 2026-12-10T08:27:36+00:00\n"
+"Project-Id-Version: Medical Circle 4.0.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/medical-circle\n"
 "X-Domain: medical-circle\n"
+"X-Generator: WP-CLI 3.0.1\n"
 
 #. Theme Name of the theme
-#: style.css
+#: style.css:2
 #: acmethemes/admin-notice/class-admin-notice-handler.php:183
 #: acmethemes/at-theme-info/class-at-theme-info.php:1330
 #: acmethemes/hooks/slider-selection.php:30
@@ -23,22 +23,22 @@ msgid "Medical Circle"
 msgstr ""
 
 #. Theme URI of the theme
-#: style.css
+#: style.css:3
 msgid "https://www.acmethemes.com/themes/medical-circle"
 msgstr ""
 
 #. Description of the theme
-#: style.css
+#: style.css:6
 msgid "Medical Circle WordPress Theme is well suited for hospital, nursing home, general clinics, medical store, dental, pediatric, gynaecology, veterinary clinics, pediatric and overall medial websites as well as personal portfolio sites for dentists, doctors, surgeons, gynaecologist, general therapist and all medical sector people. Medical Circle is designed in a way that you can use this theme for a variety of website like business, corporate, conference, charity, nonprofit, environmental, gym, parallax, political, one page, multipage, spa and shop etc. Medical Circle is one of the most accessible themes which can easily accommodate all type of users with no coding skills to advanced developers. Medical Circle includes excellent resources for medical professionals and practices of all kinds, with one click demo import, inbuilt theme options, page builder friendly design, and customizer based theme options, added custom widgets and many more things. In addition, it includes lots of options for header section, menu section, slider section, home page layout, sidebar options, blog page options, image size options, translation ready. This theme is an awesome theme due to its flexible features and SEO friendly design."
 msgstr ""
 
 #. Author of the theme
-#: style.css
+#: style.css:4
 msgid "acmethemes"
 msgstr ""
 
 #. Author URI of the theme
-#: style.css
+#: style.css:5
 msgid "https://www.acmethemes.com/"
 msgstr ""
 
@@ -2096,13 +2096,11 @@ msgstr ""
 msgid "%1$s installed and activated successfully."
 msgstr ""
 
-#. translators: 1: plugin name.
 #: acmethemes/library/tgm/class-tgm-plugin-activation.php:3509
 #: acmethemes/library/tgm/class-tgm-plugin-activation.php:3517
 msgid "Show Details"
 msgstr ""
 
-#. translators: 1: plugin name.
 #: acmethemes/library/tgm/class-tgm-plugin-activation.php:3509
 #: acmethemes/library/tgm/class-tgm-plugin-activation.php:3517
 msgid "Hide Details"
@@ -2603,6 +2601,7 @@ msgid "Make Appointment"
 msgstr ""
 
 #. Template Name of the theme
+#: page-templates/template-builder.php:3
 msgid "AT Builder Page"
 msgstr ""
 
